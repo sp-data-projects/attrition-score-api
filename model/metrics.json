@@ -1,0 +1,32 @@
+{
+  "roc_auc": 0.7864,
+  "cv_auc_mean": 0.7955,
+  "cv_auc_std": 0.0196,
+  "n_train": 1176,
+  "n_test": 294,
+  "features": [
+    "age",
+    "daily_rate",
+    "distance_from_home",
+    "environment_satisfaction",
+    "hourly_rate",
+    "job_involvement",
+    "job_level",
+    "job_satisfaction",
+    "monthly_income",
+    "monthly_rate",
+    "num_companies_worked",
+    "over_time",
+    "percent_salary_hike",
+    "performance_rating",
+    "relationship_satisfaction",
+    "stock_option_level",
+    "total_working_years",
+    "training_times_last_year",
+    "work_life_balance",
+    "years_at_company",
+    "years_in_current_role",
+    "years_since_last_promotion",
+    "years_with_curr_manager"
+  ]
+}
